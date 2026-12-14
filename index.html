@@ -114,10 +114,11 @@ section{padding:56px 0 8px}
 .two{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;margin-top:24px;align-items:start}
 .about p{font-size:16px;margin:0 0 14px;max-width:62ch}
 .about .sig{font-family:"Playfair Display",serif;font-style:italic;font-size:22px}
-.gear{list-style:none;margin:18px 0 0;padding:0;border-top:2px solid var(--line)}
-.gear li{display:flex;justify-content:space-between;gap:16px;padding:11px 2px;border-bottom:1px solid var(--line);font-size:14px}
-.gear li span:first-child{color:var(--muted);font-weight:700}
-.gear li span:last-child{font-weight:700;text-align:right}
+.gear{margin:26px 0 0;border-top:2px solid var(--line)}
+.gear>h3{font-size:24px;font-weight:800;margin:18px 0 4px}
+.gear-group{padding:12px 2px;border-bottom:1px solid var(--line)}
+.gear-group h4{margin:0 0 3px;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.gear-group p{margin:0;font-size:15px;font-weight:600}
 .diary{border:2px solid var(--line);background:var(--card);padding:6px 22px}
 .entry{padding:16px 0}
 .entry+.entry{border-top:1px solid var(--line)}
@@ -280,15 +281,17 @@ footer{margin-top:64px;border-top:2px solid var(--line);padding:28px 0 44px}
         <p data-i18n="about2">SSQP идва от никнейма ми sesquipe, а той — от sesquipedalian, думата за човек, който използва дълги думи. Иронията, че на етикета остават само четири букви, не ми убягва.</p>
         <p data-i18n="about3">Не гоня тъмни бири за себе си — предпочитам светли, сухи и пивки. Но когато приятелите поискат нещо тъмно, се ражда партида като шварцбира #05.</p>
         <p class="sig">— Павел / sesquipe</p>
-        <ul class="gear">
-          <li><span data-i18n="gKettle">Котле</span><span>Brew Monk B30</span></li>
-          <li><span data-i18n="gSecond">Втори съд</span><span>Brew Monk S20</span></li>
-          <li><span data-i18n="gFermenter">Ферментатор</span><span data-i18n="gFermenterV">Brew Monk, коничен</span></li>
-          <li><span data-i18n="gMill">Мелница</span><span data-i18n="gMillV">Тривалцова</span></li>
-          <li><span data-i18n="gWater">Вода</span><span data-i18n="gWaterV">Изворна</span></li>
-          <li><span data-i18n="gEnergy">Енергия</span><span data-i18n="gEnergyV">Слънчеви панели</span></li>
-          <li><span data-i18n="gRoom">Ферментация</span><span data-i18n="gRoomV">Кирпичено помещение, естествена температура</span></li>
-        </ul>
+        <div class="gear">
+          <h3 data-i18n="gearTitle">Оборудване</h3>
+          <div class="gear-group"><h4 data-i18n="gPrep">Подготовка</h4><p data-i18n="gPrepV">Ръчна тривалцова мелница за малц</p></div>
+          <div class="gear-group"><h4 data-i18n="gBrew">Варене</h4><p data-i18n="gBrewV">Brew Monk B40 Wi-Fi · изолация Brew Monk 40 · неръждаема охлаждаща серпентина · бъркалка за малцова каша 50 см</p></div>
+          <div class="gear-group"><h4 data-i18n="gSparge">Промиване</h4><p data-i18n="gSpargeV">Нагревател за промивни води Brew Monk S25</p></div>
+          <div class="gear-group"><h4 data-i18n="gFerm">Ферментация</h4><p data-i18n="gFermV">Неръждаем коничен ферментатор Brew Monk 30 · ферментатор с плоско дъно Fermzilla 30</p></div>
+          <div class="gear-group"><h4 data-i18n="gMonitor">Следене</h4><p data-i18n="gMonitorV">Хидрометър Brew Monk</p></div>
+          <div class="gear-group"><h4 data-i18n="gOther">Други</h4><p data-i18n="gOtherV">Чорапче за сухо охмеляване</p></div>
+          <div class="gear-group"><h4 data-i18n="gClean">Почистване и дезинфекция</h4><p data-i18n="gCleanV">Машинна метална четка за бутилки · електрически спрей · сушилник за 50 бутилки</p></div>
+          <div class="gear-group"><h4 data-i18n="gBottle">Пълнене</h4><p data-i18n="gBottleV">Ръчен сифон Medium</p></div>
+        </div>
       </div>
       <div id="diary">
         <p class="kicker" style="margin-bottom:12px" data-i18n="diaryKicker">Дневник · кратки записи</p>
@@ -351,8 +354,15 @@ aboutTitle:"За пивоварната",
 about1:"Здравей, аз съм Павел — sesquipe. Живея в село Никюп и работя във Велико Търново, а в свободното си време варя бира у дома, all-grain, в малки партиди.",
 about2:"SSQP идва от никнейма ми sesquipe, а той — от sesquipedalian, думата за човек, който използва дълги думи. Иронията, че на етикета остават само четири букви, не ми убягва.",
 about3:"Не гоня тъмни бири за себе си — предпочитам светли, сухи и пивки. Но когато приятелите поискат нещо тъмно, се ражда партида като шварцбира #05.",
-gKettle:"Котле",gSecond:"Втори съд",gFermenter:"Ферментатор",gFermenterV:"Brew Monk, коничен",gMill:"Мелница",gMillV:"Тривалцова",
-gWater:"Вода",gWaterV:"Изворна",gEnergy:"Енергия",gEnergyV:"Слънчеви панели",gRoom:"Ферментация",gRoomV:"Кирпичено помещение, естествена температура",
+gearTitle:"Оборудване",
+gPrep:"Подготовка",gPrepV:"Ръчна тривалцова мелница за малц",
+gBrew:"Варене",gBrewV:"Brew Monk B40 Wi-Fi · изолация Brew Monk 40 · неръждаема охлаждаща серпентина · бъркалка за малцова каша 50 см",
+gSparge:"Промиване",gSpargeV:"Нагревател за промивни води Brew Monk S25",
+gFerm:"Ферментация",gFermV:"Неръждаем коничен ферментатор Brew Monk 30 · ферментатор с плоско дъно Fermzilla 30",
+gMonitor:"Следене",gMonitorV:"Хидрометър Brew Monk",
+gOther:"Други",gOtherV:"Чорапче за сухо охмеляване",
+gClean:"Почистване и дезинфекция",gCleanV:"Машинна метална четка за бутилки · електрически спрей · сушилник за 50 бутилки",
+gBottle:"Пълнене",gBottleV:"Ръчен сифон Medium",
 diaryKicker:"Дневник · кратки записи",
 d1t:"Mexican Lager е готова",d1p:"Партида #03 стигна до деня „готова за пиене“: 3 бутилки по 0.33 и 41 по 0.5, със зелени капачки.",
 d2t:"Motueka е бутилирана",d2p:"Партида #04 лагерува на стайна температура до 19.12, а най-добра ще е след 12.01.2027.",
@@ -382,8 +392,15 @@ aboutTitle:"About the brewery",
 about1:"Hi, I am Pavel — sesquipe. I live in the village of Nikyup and work in Veliko Tarnovo, and in my free time I brew beer at home, all-grain, in small batches.",
 about2:"SSQP comes from my nickname sesquipe, which comes from sesquipedalian — the word for someone who uses long words. The irony that only four letters fit on the label is not lost on me.",
 about3:"Dark beers are not really my thing — I prefer pale, dry and drinkable. But when friends ask for something dark, a batch like Schwarzbier #05 is born.",
-gKettle:"Kettle",gSecond:"Second vessel",gFermenter:"Fermenter",gFermenterV:"Brew Monk, conical",gMill:"Mill",gMillV:"Three-roller",
-gWater:"Water",gWaterV:"Spring",gEnergy:"Energy",gEnergyV:"Solar panels",gRoom:"Fermentation",gRoomV:"Adobe room, natural temperature",
+gearTitle:"Equipment",
+gPrep:"Preparation",gPrepV:"Manual three-roller malt mill",
+gBrew:"Brewing",gBrewV:"Brew Monk B40 Wi-Fi · Brew Monk 40 insulation · stainless steel cooling coil · 50 cm mash paddle",
+gSparge:"Sparging",gSpargeV:"Brew Monk S25 sparge water heater",
+gFerm:"Fermentation",gFermV:"Brew Monk 30 stainless conical fermenter · Fermzilla 30 flat-bottom fermenter",
+gMonitor:"Monitoring",gMonitorV:"Brew Monk hydrometer",
+gOther:"Other",gOtherV:"Dry-hop sock",
+gClean:"Cleaning and sanitising",gCleanV:"Machine metal bottle brush · electric spray · drying rack for 50 bottles",
+gBottle:"Bottling",gBottleV:"Medium manual siphon",
 diaryKicker:"Diary · short notes",
 d1t:"Mexican Lager is ready",d1p:"Batch #03 reached its “ready to drink” day: 3 bottles of 0.33 and 41 of 0.5, with green caps.",
 d2t:"Motueka is bottled",d2p:"Batch #04 is lagering at room temperature until 19.12, and will be at its best after 12.01.2027.",
