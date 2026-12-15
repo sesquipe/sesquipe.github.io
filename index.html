@@ -110,6 +110,12 @@ section{padding:56px 0 8px}
 .rrow .mut{color:var(--muted);font-size:14px}
 .rrow button{font:inherit;font-weight:800;font-size:13px;min-height:40px;padding:8px 16px;border:2px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer}
 .rrow button:hover{background:var(--ink);color:var(--paper)}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px}
+.gallery figure{margin:0;border:2px solid var(--line);background:var(--card);overflow:hidden}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.gallery figcaption{padding:10px 12px;font-size:13px;font-weight:600;color:var(--muted)}
+@media(max-width:860px){.gallery{grid-template-columns:repeat(2,1fr)}}
 /* about + diary */
 .two{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;margin-top:24px;align-items:start}
 .about p{font-size:16px;margin:0 0 14px;max-width:62ch}
@@ -272,6 +278,25 @@ footer{margin-top:64px;border-top:2px solid var(--line);padding:28px 0 44px}
     <div class="recipes" id="recipeList"></div>
   </section>
 
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="sec-head">
+      <h2 data-i18n="galleryTitle">Пивоварната</h2>
+      <p data-i18n="galleryIntro">Кирпичено помещение в Никюп, изворна вода и слънчева енергия — така изглежда SSQP отвътре, декември 2026.</p>
+    </div>
+    <hr class="rule">
+    <div class="gallery">
+      <figure><img src="/photos/brewmonk.jpg" alt="Brew Monk B40 и S25 — сърцето на пивоварната" loading="lazy"><figcaption data-i18n="gal1">Brew Monk B40 и S25 — сърцето на пивоварната</figcaption></figure>
+      <figure><img src="/photos/mill.jpg" alt="Ръчната тривалцова мелница за малц" loading="lazy"><figcaption data-i18n="gal2">Ръчната тривалцова мелница за малц</figcaption></figure>
+      <figure><img src="/photos/ingredients.jpg" alt="Суровините за шварцбира #05, току-що пристигнали" loading="lazy"><figcaption data-i18n="gal3">Суровините за шварцбира #05, току-що пристигнали</figcaption></figure>
+      <figure><img src="/photos/yeast.jpg" alt="Маята W-34/70 чака в хладилника" loading="lazy"><figcaption data-i18n="gal4">Маята W-34/70 чака в хладилника</figcaption></figure>
+      <figure><img src="/photos/fermenter.jpg" alt="Коничният ферментатор и изворната вода" loading="lazy"><figcaption data-i18n="gal5">Коничният ферментатор и изворната вода</figcaption></figure>
+      <figure><img src="/photos/fermzilla.jpg" alt="Fermzilla 30 — бутилиращият съд" loading="lazy"><figcaption data-i18n="gal6">Fermzilla 30 — бутилиращият съд</figcaption></figure>
+      <figure><img src="/photos/bottling.jpg" alt="Сушилникът за бутилки, капачковачката и серпентината" loading="lazy"><figcaption data-i18n="gal7">Сушилникът за бутилки, капачковачката и серпентината</figcaption></figure>
+      <figure><img src="/photos/crates.jpg" alt="Касите със зелени капачки — „Рамбо“ #03 под масата" loading="lazy"><figcaption data-i18n="gal8">Касите със зелени капачки — „Рамбо“ #03 под масата</figcaption></figure>
+    </div>
+  </section>
+
   <!-- ABOUT + DIARY -->
   <section id="about">
     <div class="sec-head"><h2 data-i18n="aboutTitle">За пивоварната</h2></div>
@@ -336,7 +361,7 @@ footer{margin-top:64px;border-top:2px solid var(--line);padding:28px 0 44px}
 
 <script>
 var I18N = {
-bg:{brandSub:"Домашна пивоварна",navBatches:"Партиди",navRecipes:"Рецепти",navAbout:"За пивоварната",navDiary:"Дневник",
+bg:{brandSub:"Домашна пивоварна",navBatches:"Партиди",navRecipes:"Рецепти",navAbout:"За пивоварната",navDiary:"Дневник",galleryTitle:"Пивоварната",galleryIntro:"Кирпичено помещение в Никюп, изворна вода и слънчева енергия — така изглежда SSQP отвътре, декември 2026.",gal1:"Brew Monk B40 и S25 — сърцето на пивоварната",gal2:"Ръчната тривалцова мелница за малц",gal3:"Суровините за шварцбира #05, току-що пристигнали",gal4:"Маята W-34/70 чака в хладилника",gal5:"Коничният ферментатор и изворната вода",gal6:"Fermzilla 30 — бутилиращият съд",gal7:"Сушилникът за бутилки, капачковачката и серпентината",gal8:"Касите със зелени капачки — „Рамбо“ #03 под масата",
 heroKicker:"Никюп · Велико Търново · България",heroSub:"Домашна пивоварна на Павел / sesquipe",
 heroLead:"Малка домашна пивоварна, която вари с изворна вода и слънчева енергия, а ферментацията оставя на естествената температура в кирпичено помещение. Тук всяка партида получава своя страница: рецепта, дати, етикет и какво се получи накрая.",
 chipWater:"Изворна вода",chipSolar:"Слънчеви панели",chipAdobe:"Кирпичено помещение",chipGrain:"All-grain",
@@ -374,7 +399,7 @@ batchWord:"Партида",openBatch:"Отвори партидата",brewed:"�
 ready:"Готова за пиене",conditioning:"Отлежава",cap:"Капачка",hops:"Хмел",style:"Стил",status:"Статус",
 bottles:"Бутилки",noteTitle:"Бележки от дневника",timeline:"Хронология",recipeBtn:"Рецепта",
 capBlack:"Черна",capGreen:"Зелена"},
-en:{brandSub:"Home Brewery",navBatches:"Batches",navRecipes:"Recipes",navAbout:"About the brewery",navDiary:"Diary",
+en:{brandSub:"Home Brewery",navBatches:"Batches",navRecipes:"Recipes",navAbout:"About the brewery",navDiary:"Diary",galleryTitle:"The brewery",galleryIntro:"An adobe room in Nikyup, spring water and solar power — this is SSQP from the inside, December 2026.",gal1:"Brew Monk B40 and S25 — the heart of the brewery",gal2:"The manual three-roller malt mill",gal3:"Ingredients for Schwarzbier #05, just arrived",gal4:"W-34/70 yeast waiting in the fridge",gal5:"The conical fermenter and spring water",gal6:"Fermzilla 30 — the bottling vessel",gal7:"Bottle dryer, crown capper and cooling coil",gal8:"Crates with green caps — “Rambo” #03 under the table",
 heroKicker:"Nikyup · Veliko Tarnovo · Bulgaria",heroSub:"Pavel / sesquipe's home brewery",
 heroLead:"A small home brewery that brews with spring water and solar power, and leaves fermentation to the natural temperature of an adobe room. Every batch gets its own page here: recipe, dates, label, and how it turned out in the end.",
 chipWater:"Spring water",chipSolar:"Solar panels",chipAdobe:"Adobe room",chipGrain:"All-grain",
