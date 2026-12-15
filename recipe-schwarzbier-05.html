@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>#05 Schwarzbier — пълна рецепта · SSQP Домашна пивоварна</title>
+<meta name="description" content="Пълната рецепта за SSQP партида #05 Schwarzbier: 10 литра, суха и пивка тъмна бира, стъпка по стъпка от смилането до затварянето на ферментатора.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f5f0;--ink:#141310;--muted:#6b675e;--line:#141310;--card:#fffef9;--soft:#ece8de;--shadow:6px 6px 0 var(--ink)}
+@media (prefers-color-scheme:dark){:root{--paper:#121110;--ink:#f2efe6;--muted:#a49d8f;--line:#f2efe6;--card:#1b1a17;--soft:#24221e;--shadow:6px 6px 0 rgba(242,239,230,.85)}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{border-bottom:2px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:10}
+.bar{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap;padding:8px 0}
+.brand{font-family:"Playfair Display",serif;font-weight:900;font-size:22px;text-decoration:none;color:inherit}
+.brand small{display:block;font-family:Manrope,sans-serif;font-weight:700;font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
+.lang{display:flex;border:2px solid var(--line);border-radius:999px;overflow:hidden;margin-left:auto}
+.lang button{border:0;background:transparent;color:var(--ink);font:inherit;font-weight:800;font-size:13px;padding:9px 14px;cursor:pointer;min-height:38px}
+.lang button.on{background:var(--ink);color:var(--paper)}
+main{padding:44px 0 20px}
+.kicker{font-weight:800;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(40px,8vw,72px);font-weight:900;line-height:1.02;margin:10px 0 6px}
+.sub{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(18px,3vw,24px);margin:0 0 22px;color:var(--muted)}
+.target{border:2px solid var(--line);background:var(--card);box-shadow:var(--shadow);padding:18px 22px;font-size:17px;margin:24px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:26px 0}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+.box{border:2px solid var(--line);background:var(--card);padding:20px 24px}
+h2{font-family:"Playfair Display",serif;font-size:clamp(26px,4vw,36px);font-weight:900;margin:40px 0 6px}
+.box h2{font-size:24px;margin:0 0 10px}
+ul,ol{padding-left:22px;margin:8px 0}li{margin:6px 0}
+.note{color:var(--muted);font-size:14px}
+.steps{list-style:none;padding:0;counter-reset:step;margin:18px 0}
+.steps li{counter-increment:step;border-top:1px solid var(--line);padding:16px 0 16px 58px;position:relative}
+.steps li::before{content:counter(step);position:absolute;left:0;top:14px;width:38px;height:38px;border:2px solid var(--line);border-radius:50%;display:grid;place-items:center;font-family:"Playfair Display",serif;font-weight:900}
+.steps b.t{display:block;font-size:17px;margin-bottom:3px}
+.back{display:inline-flex;min-height:46px;align-items:center;padding:10px 20px;border:2px solid var(--line);border-radius:999px;font-weight:800;text-decoration:none;color:inherit;margin:26px 0}
+.back:hover{background:var(--ink);color:var(--paper)}
+footer{border-top:2px solid var(--line);margin-top:44px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+[lang="en"]{display:none}
+body.en [lang="bg"]{display:none}
+body.en [lang="en"]{display:revert}
+body.en li[lang="en"],body.en p[lang="en"]{display:block}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="/">SSQP<small>Домашна пивоварна · sesquipe.org</small></a>
+<div class="lang" role="group" aria-label="Language">
+<button id="langBg" class="on" type="button">БГ</button>
+<button id="langEn" type="button">EN</button>
+</div>
+</div></header>
+
+<main class="wrap">
+<p class="kicker" lang="bg">Партида #05 · пълна рецепта · планирана за 18.12.2026</p>
+<p class="kicker" lang="en">Batch #05 · full recipe · planned for 18 Dec 2026</p>
+<h1>Schwarzbier</h1>
+<p class="sub" lang="bg">Тъмен, но сух и пивък — малка партида за приятели, варена с изворна вода и слънчева енергия в Никюп.</p>
+<p class="sub" lang="en">Dark, but dry and drinkable — a small batch for friends, brewed with spring water and solar power in Nikyup.</p>
+
+<div class="target" lang="bg"><b>Цел:</b> 10 л във ферментера · OG ≈ 1.049 · FG ≈ 1.010–1.012 · ≈ 5,0% ABV · ≈ 24 IBU · златна капачка</div>
+<div class="target" lang="en"><b>Target:</b> 10 L into the fermenter · OG ≈ 1.049 · FG ≈ 1.010–1.012 · ≈ 5.0% ABV · ≈ 24 IBU · gold crown cap</div>
+
+<div class="grid">
+<div class="box">
+<h2 lang="bg">Съставки</h2><h2 lang="en">Ingredients</h2>
+<ul lang="bg">
+<li>Pilsner малц — <b>1,65 кг</b></li>
+<li>Светъл Munich малц — <b>450 г</b></li>
+<li>Caramel Munich II — <b>100 г</b></li>
+<li>Черен малц — <b>100 г</b>, добавя се чак в последните 15 минути от майшуването</li>
+<li>Hallertau Mittelfrüh — <b>17 г на 60 мин</b> + <b>10 г на 10 мин</b></li>
+<li>SafLager W-34/70 — <b>2 × 10 г</b> суха мая</li>
+<li>Изворна вода — общо <b>≈ 15,3 л</b></li>
+</ul>
+<ul lang="en">
+<li>Pilsner malt — <b>1.65 kg</b></li>
+<li>Light Munich malt — <b>450 g</b></li>
+<li>Caramel Munich II — <b>100 g</b></li>
+<li>Black malt — <b>100 g</b>, added only in the last 15 minutes of the mash</li>
+<li>Hallertau Mittelfrüh — <b>17 g at 60 min</b> + <b>10 g at 10 min</b></li>
+<li>SafLager W-34/70 — <b>2 × 10 g</b> dry yeast</li>
+<li>Spring water — <b>≈ 15.3 L</b> in total</li>
+</ul>
+<p class="note" lang="bg">Черният малц влиза късно, за да даде цвят и лек печен вкус, без грубост. Събраната утайка W-34/70 от предишната партида остава за следващия светъл лагер — тук се ползват новите пакетчета.</p>
+<p class="note" lang="en">The black malt goes in late for colour and a gentle roast note without harshness. Harvested W-34/70 slurry from the previous batch is kept for the next pale lager — this one gets fresh sachets.</p>
+</div>
+<div class="box">
+<h2 lang="bg">Вода и оборудване</h2><h2 lang="en">Water and equipment</h2>
+<ul lang="bg">
+<li>Майш вода: <b>≈ 7,4 л</b> (3,2 л/кг)</li>
+<li>Промивна вода: <b>≈ 7,9 л</b> на 76–78°C</li>
+<li>Обем преди варене: <b>≈ 13,2 л</b></li>
+<li>Ръчна тривалцова мелница</li>
+<li>Brew Monk B40 Wi-Fi с изолация</li>
+<li>Нагревател за промивни води Brew Monk S25</li>
+<li>Неръждаема охлаждаща серпентина</li>
+<li>Неръждаем коничен ферментатор Brew Monk 30</li>
+<li>Хидрометър</li>
+</ul>
+<ul lang="en">
+<li>Mash water: <b>≈ 7.4 L</b> (3.2 L/kg)</li>
+<li>Sparge water: <b>≈ 7.9 L</b> at 76–78°C</li>
+<li>Pre-boil volume: <b>≈ 13.2 L</b></li>
+<li>Manual three-roller malt mill</li>
+<li>Brew Monk B40 Wi-Fi with insulation</li>
+<li>Brew Monk S25 sparge-water heater</li>
+<li>Stainless cooling coil</li>
+<li>Brew Monk 30 stainless conical fermenter</li>
+<li>Hydrometer</li>
+</ul>
+<p class="note" lang="bg">Сметката приема поглъщане ≈ 0,9 л/кг, изпарение ≈ 1,8 л за 60 минути и ≈ 1,4 л загуби и свиване. Целта, която се гони на деня, е 13,2 л преди варене.</p>
+<p class="note" lang="en">The calculation assumes ≈ 0.9 L/kg grain absorption, ≈ 1.8 L boil-off in 60 minutes and ≈ 1.4 L losses and shrinkage. The number to hit on the day is 13.2 L pre-boil.</p>
+</div>
+</div>
+
+<h2 lang="bg">Денят на варенето, стъпка по стъпка</h2>
+<h2 lang="en">Brew day, step by step</h2>
+
+<ol class="steps" lang="bg">
+<li><b class="t">Подготовка и дезинфекция</b>Ферментаторът, капакът, водният затвор и всичко, което ще докосне охладената мъст, се почистват и дезинфекцират предварително. Съставките се претеглят: 1,65 кг Pilsner, 450 г Munich, 100 г Caramel Munich II и отделно 100 г черен малц.</li>
+<li><b class="t">Смилане</b>Светлите малцове се смилат заедно на ръчната тривалцова мелница. Черният малц се смила отделно и чака настрани — той влиза в майша чак накрая.</li>
+<li><b class="t">Загряване на майш водата</b>≈ 7,4 л изворна вода се загряват в Brew Monk B40 до 71–72°C, защото малцът през декември е студен и ще свали температурата при смесването.</li>
+<li><b class="t">Майшуване — 65–66°C за 60 минути</b>Смеленият светъл малц се добавя бавно при разбъркване, за да няма бучки. Целта е 65–66°C за 60 минути: ниската температура дава ферментираема мъст и сухия финал, който търсим при този шварцбир.</li>
+<li><b class="t">Черният малц — на 45-ата минута</b>На 45-ата минута от майшуването се добавят 100-те грама черен малц. Така се извличат цветът и лекият печен характер, без грубата горчивина на дългото майшуване на тъмен малц.</li>
+<li><b class="t">Промиване</b>Докато майшът почива, промивната вода (≈ 7,9 л) се загрява в Brew Monk S25 до 76–78°C. След 60-ата минута майшът се промива бавно, докато в котела се съберат ≈ 13,2 л мъст преди варене.</li>
+<li><b class="t">Варене — 60 минути</b>Мъстта се довежда до кипене и се вари 60 минути. В началото на варенето се добавят 17 г Hallertau Mittelfrüh за горчивина, а на 50-ата минута (10 минути преди края) — още 10 г за аромат. Общата горчивина е около 24 IBU.</li>
+<li><b class="t">Охлаждане до 13–15°C</b>След края на варенето мъстта се охлажда с неръждаемата серпентина до 13–15°C — температура за засяване на лагерната мая. През декември студената вода върши тази работа бързо.</li>
+<li><b class="t">Измерване и прехвърляне</b>Преди прехвърлянето се измерва началната плътност с хидрометъра — цел OG ≈ 1.049. Около 10 л охладена мъст се прехвърлят в дезинфекцирания коничен ферментатор, като се оставя утайката в котела.</li>
+<li><b class="t">Засяване на маята</b>Двете пакетчета SafLager W-34/70 (2 × 10 г) се поръсват равномерно върху повърхността на мъстта. Двойната доза е заради студената ферментация — маята трябва да тръгне уверено при 12–13°C.</li>
+<li><b class="t">Затваряне на ферментатора</b>Ферментаторът се затваря плътно, поставя се водният затвор и се пренася при инвертора на слънчевите панели, където е изолирано и температурата държи около 12–13°C. Слънцето е варило бирата, слънцето ще я и ферментира — буквално като на логото.</li>
+</ol>
+
+<ol class="steps" lang="en">
+<li><b class="t">Preparation and sanitising</b>The fermenter, lid, airlock and everything that will touch cooled wort are cleaned and sanitised in advance. Ingredients are weighed out: 1.65 kg Pilsner, 450 g Munich, 100 g Caramel Munich II, and separately 100 g black malt.</li>
+<li><b class="t">Milling</b>The pale malts are milled together on the manual three-roller mill. The black malt is milled separately and waits aside — it joins the mash only at the end.</li>
+<li><b class="t">Heating the strike water</b>≈ 7.4 L of spring water is heated in the Brew Monk B40 to 71–72°C, because December malt is cold and will pull the temperature down when mixed in.</li>
+<li><b class="t">Mashing — 65–66°C for 60 minutes</b>The milled pale malt is stirred in slowly to avoid dough balls. The target is 65–66°C for 60 minutes: the low temperature gives a fermentable wort and the dry finish this Schwarzbier is after.</li>
+<li><b class="t">Black malt — at minute 45</b>At minute 45 of the mash, the 100 g of black malt goes in. That extracts colour and a gentle roast character without the harsh bitterness of mashing dark malt for the full hour.</li>
+<li><b class="t">Sparging</b>While the mash rests, sparge water (≈ 7.9 L) heats in the Brew Monk S25 to 76–78°C. After 60 minutes the mash is sparged slowly until ≈ 13.2 L of wort is collected pre-boil.</li>
+<li><b class="t">Boil — 60 minutes</b>The wort is brought to the boil and boiled for 60 minutes. At the start, 17 g Hallertau Mittelfrüh goes in for bitterness; at minute 50 (10 minutes before the end), another 10 g for aroma. Total bitterness is about 24 IBU.</li>
+<li><b class="t">Chilling to 13–15°C</b>After the boil, the wort is chilled with the stainless coil to 13–15°C — pitching temperature for lager yeast. In December, cold water does this job quickly.</li>
+<li><b class="t">Gravity reading and transfer</b>Original gravity is measured with the hydrometer before transfer — target OG ≈ 1.049. About 10 L of cooled wort goes into the sanitised conical fermenter, leaving the trub behind in the kettle.</li>
+<li><b class="t">Pitching the yeast</b>Both sachets of SafLager W-34/70 (2 × 10 g) are sprinkled evenly over the wort surface. The double pitch is for the cold fermentation — the yeast needs to start confidently at 12–13°C.</li>
+<li><b class="t">Sealing the fermenter</b>The fermenter is sealed, the airlock fitted, and it moves next to the solar-panel inverter, where it is insulated and holds around 12–13°C. The sun brewed this beer; the sun will ferment it too — literally like the logo.</li>
+</ol>
+
+<h2 lang="bg">След затварянето</h2>
+<h2 lang="en">After sealing</h2>
+<p lang="bg">Ферментацията върви при естествена температура до инвертора. След като плътността се стабилизира около FG 1.010–1.012, бирата отлежава студено в кирпиченото помещение 3–5 седмици, без да замръзва. Бутилирането е със захарен сироп, разбъркан наведнъж в цялата партида, за около 2,5 обема CO₂, а бутилките се разпознават по златната капачка.</p>
+<p lang="en">Fermentation runs at natural temperature beside the inverter. Once gravity stabilises around FG 1.010–1.012, the beer cold-conditions in the adobe room for 3–5 weeks, without freezing. Bottling uses priming sugar syrup mixed through the whole batch for about 2.5 volumes of CO₂, and the bottles are recognised by their gold crown caps.</p>
+<p class="note" lang="bg">Рецептата е публикувана преди варенето. Реалните OG, FG и дати ще бъдат добавени тук след деня на варенето — както са записани в пивоварния дневник.</p>
+<p class="note" lang="en">This recipe is published before brew day. Actual OG, FG and dates will be added here afterwards — exactly as recorded in the brewing diary.</p>
+
+<a class="back" href="/" lang="bg">← Към всички партиди</a>
+<a class="back" href="/" lang="en">← Back to all batches</a>
+</main>
+
+<footer><div class="wrap"><b>SSQP</b> · <span lang="bg">Домашна пивоварна</span><span lang="en">Home brewery</span> · sesquipe.org · <span lang="bg">Никюп / Велико Търново · изворна вода · слънчева енергия · ЕКО</span><span lang="en">Nikyup / Veliko Tarnovo · spring water · solar power · ECO</span></div></footer>
+
+<script>
+var bg=document.getElementById('langBg'),en=document.getElementById('langEn');
+function setLang(l){document.body.classList.toggle('en',l==='en');bg.classList.toggle('on',l!=='en');en.classList.toggle('on',l==='en');document.documentElement.lang=l;}
+bg.onclick=function(){setLang('bg')};en.onclick=function(){setLang('en')};
+</script>
+</body>
+</html>
